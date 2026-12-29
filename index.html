@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AquaDynamic</title>
+  <meta name="description" content="AquaDynamic à Agbalépédo (Lomé) : rééducation, kinésithérapie, balnéothérapie et aquagym depuis 2022. Appelez le +228 90 22 55 21 ou écrivez-nous sur WhatsApp.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B5C8A">
+
+  <!-- Open Graph (partage sur les réseaux sociaux) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="AquaDynamic">
+  <meta property="og:description" content="Centre de santé, rééducation, kinésithérapie, balnéothérapie et aquagym à Agbalépédo, derrière l'Orabank de GTA (Lomé). Fondé en 2022.">
+
+  <!-- Favicon utilisant le logo officiel AquaDynamic -->
+  <link rel="icon" type="image/png" href="assets/images/logo2.png">
+  <link rel="apple-touch-icon" href="assets/images/logo2.png">
+
+  <!-- Polices légères avec chargement non bloquant et polices système de secours -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Feuille de style principale -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Lien d'évitement pour l'accessibilité clavier -->
+  <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+  <!-- ===================== A. HEADER / NAVIGATION ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="Clinique AquaDynamic - Retour à l'accueil">
+        <span class="brand-mark">
+          <img
+            class="brand-logo"
+            src="assets/images/logo2.png"
+            alt="Logo AquaDynamic"
+            width="44"
+            height="44"
+            decoding="async"
+          >
+        </span>
+        <span class="brand-text">
+          <strong>AquaDynamic</strong>
+        </span>
+      </a>
+
+      <!-- Bouton hamburger (mobile) -->
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Ouvrir le menu de navigation"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+      </button>
+
+      <!-- Menu principal -->
+      <nav class="site-nav" id="nav-menu" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="#accueil">Accueil</a></li>
+          <li><a class="nav-link" href="#a-propos">À propos</a></li>
+          <li><a class="nav-link" href="#services">Services</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="#contact">
+          Prendre rendez-vous
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <!-- ===================== B. HERO SECTION ===================== -->
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 id="hero-title" class="hero-title">
+            Retrouvez votre mobilité, retrouvez votre bien-être.
+          </h1>
+          <p class="hero-subtitle">
+            Depuis 2022 à Agbalépédo (Lomé), AquaDynamic vous accompagne en kinésithérapie,
+            rééducation, balnéothérapie et aquagym avec des soins personnalisés pour soulager vos
+            douleurs et retrouver le plaisir du mouvement.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#contact">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="3"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              Prendre rendez-vous
+            </a>
+            <a class="btn btn-outline btn-lg" href="https://wa.me/22890225521?text=Bonjour%20AquaDynamic%2C%20je%20souhaite%20prendre%20rendez-vous." target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              Nous appeler
+            </a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Points clés de la clinique">
+            <li>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Depuis 2022 à Agbalépédo
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Séances individuelles sur rendez-vous
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Rééducation &amp; soins aquatiques
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-image-frame">
+            <img
+              src="assets/images/hero-kine.jpg"
+              alt="Un kinésithérapeute accompagne un patient lors d'un exercice de mobilité de l'épaule dans une clinique lumineuse"
+              width="1280"
+              height="720"
+              fetchpriority="high"
+            >
+          </div>
+          <div class="hero-floating-card" aria-hidden="false">
+            <span class="floating-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+            </span>
+            <div>
+              <strong>Suivi individualisé</strong>
+              <span>Écoute, douceur et objectifs clairs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== C. SECTION À PROPOS ===================== -->
+    <section class="section section-about" id="a-propos" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="image-card">
+            <img
+              src="assets/images/about-reeducation.jpg"
+              alt="Séance de rééducation fonctionnelle assistée par une kinésithérapeute sur une table de soin moderne"
+              width="960"
+              height="720"
+              loading="lazy"
+            >
+          </div>
+          <div class="about-stat-badge">
+            <span class="stat-label">Depuis 2022 à Agbalépédo</span>
+            <p class="stat-detail">Kinésithérapie, balnéothérapie &amp; aquagym centrés sur vos progrès.</p>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <p class="section-eyebrow">À propos d'AquaDynamic</p>
+          <h2 id="about-title" class="section-title">
+            Un accompagnement humain, pensé pour votre récupération durable
+          </h2>
+          <p class="lead-text">
+            Fondée en <strong>2022</strong> et dirigée par <strong>M. HOEHANOU Komlan Augustin</strong>,
+            <strong>AquaDynamic</strong> est située à <strong>Agbalépédo, derrière l'Orabank de GTA (Lomé)</strong>.
+            Nous considérons chaque patient comme unique et prenons le temps d'évaluer précisément votre mobilité
+            dès la première séance.
+          </p>
+          <p>
+            Notre méthode associe techniques manuelles de kinésithérapie, rééducation progressive,
+            <strong>balnéothérapie</strong> et <strong>aquagym</strong> afin d'alléger les tensions articulaires
+            et de vous aider à retrouver confiance dans vos gestes, en douceur et durablement.
+          </p>
+
+          <ul class="about-pillars">
+            <li>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v4l2.5 2.5"></path></svg>
+              </span>
+              <div>
+                <h3>Un bilan clair dès la 1<sup>re</sup> séance</h3>
+                <p>Analyse de la douleur, de la posture et des amplitudes articulaires pour définir un plan réaliste.</p>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </span>
+              <div>
+                <h3>Un suivi continu et bienveillant</h3>
+                <p>Réévaluation régulière de vos sensations et ajustement progressif de vos exercices à domicile.</p>
+              </div>
+            </li>
+          </ul>
+
+          <a class="btn btn-secondary" href="#contact">
+            Contactez-nous
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== D. SECTION NOS SERVICES ===================== -->
+    <section class="section section-alt" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Nos services</p>
+          <h2 id="services-title" class="section-title">Des soins de kinésithérapie adaptés à chaque besoin</h2>
+          <p class="section-desc">
+            Du soulagement d'une douleur passagère à une rééducation complète après blessure,
+            nous construisons un protocole clair et respectueux de votre corps.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21c4.97 0 9-4.03 9-9s-4.03-9-9-9-9 4.03-9 9 4.03 9 9 9z"></path>
+                <path d="M12 8v8M8 12h8"></path>
+              </svg>
+            </div>
+            <h3>Kinésithérapie générale</h3>
+            <p>Prise en charge globale des troubles musculo-squelettiques, de la posture et de la mobilité au quotidien pour tous les âges.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="5" r="2.2"></circle>
+                <path d="M6 10l6 2 6-2"></path>
+                <path d="M12 12v4l-3 5M12 16l3 5"></path>
+              </svg>
+            </div>
+            <h3>Rééducation fonctionnelle</h3>
+            <p>Exercices progressifs pour retrouver votre autonomie, votre équilibre et la fluidité de vos mouvements de tous les jours.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="M9.5 12h5M12 9.5v5"></path>
+              </svg>
+            </div>
+            <h3>Rééducation après une blessure</h3>
+            <p>Accompagnement structuré après entorse, fracture ou intervention chirurgicale pour récupérer force et sécurité articulaire.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 15c2-4 4-4 6 0s4 4 6 0 4-4 4 0"></path>
+                <path d="M4 10c2-3 4-3 6 0s4 3 6 0 4-3 4 0"></path>
+              </svg>
+            </div>
+            <h3>Massage thérapeutique</h3>
+            <p>Techniques manuelles ciblées pour relâcher les tensions profondes, améliorer la circulation et favoriser la détente musculaire.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </div>
+            <h3>Rééducation sportive</h3>
+            <p>Préparation au retour à l'activité, renforcement spécifique et prévention des récidives pour les sportifs amateurs et confirmés.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3c2.5 3 5 6 5 10a5 5 0 1 1-10 0c0-4 2.5-7 5-10z"></path>
+                <path d="M10 15.5a2.5 2.5 0 0 0 4 0"></path>
+              </svg>
+            </div>
+            <h3>Traitement des douleurs musculaires et articulaires</h3>
+            <p>Soulagement ciblé des douleurs lombaires, cervicales, tendinites et raideurs articulaires grâce à des soins doux et efficaces.</p>
+          </article>
+        </div>
+
+        <!-- Pôles signatures AquaDynamic : Balnéothérapie & Aquagym -->
+        <div class="aqua-specialty-grid reveal">
+          <article class="aqua-card">
+            <div class="aqua-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path>
+                <path d="M2 17c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path>
+                <path d="M12 3c1.8 2.2 3 3.8 3 5.5a3 3 0 1 1-6 0C9 6.8 10.2 5.2 12 3z"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="aqua-badge">Spécialité AquaDynamic</span>
+              <h3>Balnéothérapie</h3>
+              <p>Rééducation douce en milieu aquatique pour réduire la pression sur les articulations, faciliter le mouvement et accélérer la récupération.</p>
+            </div>
+          </article>
+
+          <article class="aqua-card">
+            <div class="aqua-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="5.5" r="2.2"></circle>
+                <path d="M5 12c2-2 4-2 6 0s4 2 6 0 2-1.5 2-1.5"></path>
+                <path d="M2 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="aqua-badge">Bien-être &amp; tonicité</span>
+              <h3>Aquagym</h3>
+              <p>Séances dynamiques et accessibles dans l'eau pour renforcer les muscles en douceur, stimuler la circulation et entretenir votre forme physique.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== E. SECTION POURQUOI NOUS CHOISIR ===================== -->
+    <section class="section" id="avantages" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Pourquoi nous choisir ?</p>
+          <h2 id="why-title" class="section-title">La rigueur médicale alliée à un accueil rassurant</h2>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card reveal">
+            <span class="benefit-number" aria-hidden="true">01</span>
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"></path>
+              </svg>
+            </div>
+            <h3>Personnel qualifié</h3>
+            <p>Des praticiens diplômés et formés aux approches actuelles de rééducation et de thérapie manuelle.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <span class="benefit-number" aria-hidden="true">02</span>
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </div>
+            <h3>Accompagnement personnalisé</h3>
+            <p>Un plan de soin conçu selon votre rythme, vos objectifs personnels et l'évolution réelle de vos douleurs.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <span class="benefit-number" aria-hidden="true">03</span>
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+              </svg>
+            </div>
+            <h3>Équipements adaptés</h3>
+            <p>Matériel de mobilisation, renforcement et proprioception sélectionné pour une récupération progressive et sûre.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <span class="benefit-number" aria-hidden="true">04</span>
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3v18M3 12h18"></path>
+                <circle cx="12" cy="12" r="9"></circle>
+              </svg>
+            </div>
+            <h3>Environnement accueillant et professionnel</h3>
+            <p>Des espaces lumineux, calmes et parfaitement entretenus où vous vous sentez en confiance dès votre arrivée.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BANDEAU CTA CONVERSION ===================== -->
+    <section class="cta-band" aria-label="Appel à l'action rapide">
+      <div class="container cta-band-inner reveal">
+        <div>
+          <h2>Prêt(e) à prendre soin de votre mobilité ?</h2>
+          <p>Contactez notre équipe pour planifier votre bilan initial ou obtenir un renseignement.</p>
+        </div>
+        <div class="cta-band-actions">
+          <a class="btn btn-white btn-lg" href="tel:+22890225521">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            Appeler maintenant
+          </a>
+          <a class="btn btn-ghost-white btn-lg" href="https://wa.me/22890225521?text=Bonjour%20AquaDynamic%2C%20je%20souhaite%20avoir%20des%20informations%20et%20prendre%20rendez-vous." target="_blank" rel="noopener noreferrer">
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== H. SECTION CONTACT & RDV ===================== -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="section-eyebrow">Contact &amp; rendez-vous</p>
+          <h2 id="contact-title" class="section-title">Parlons de votre besoin</h2>
+          <p class="lead-text">
+            Pour une première consultation ou une question sur nos séances, appelez-nous directement
+            ou écrivez-nous sur WhatsApp ou par e-mail.
+          </p>
+
+          <address class="contact-list">
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </span>
+              <div>
+                <span class="contact-label">Téléphone</span>
+                <div class="contact-phones">
+                  <a class="contact-value" href="tel:+22890225521">+228 90 22 55 21</a>
+                  <span class="phone-sep" aria-hidden="true">/</span>
+                  <a class="contact-value" href="tel:+22896520764">+228 96 52 07 64</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon contact-icon-wa" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+              </span>
+              <div>
+                <span class="contact-label">WhatsApp</span>
+                <a class="contact-value" href="https://wa.me/22890225521?text=Bonjour%20AquaDynamic%2C%20je%20souhaite%20prendre%20rendez-vous." target="_blank" rel="noopener noreferrer">+228 90 22 55 21</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </span>
+              <div>
+                <span class="contact-label">Adresse de la clinique</span>
+                <span class="contact-value">Agbalépédo, derrière l'Orabank de GTA, Lomé, Togo</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </span>
+              <div>
+                <span class="contact-label">E-mail</span>
+                <a class="contact-value" href="mailto:komlanhoehan@gmail.com">komlanhoehan@gmail.com</a>
+              </div>
+            </div>
+          </address>
+
+          <div class="contact-direct-actions">
+            <a class="btn btn-accent contact-call-btn" href="tel:+22890225521">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              Appeler maintenant
+            </a>
+            <a class="btn btn-whatsapp contact-call-btn" href="https://wa.me/22890225521?text=Bonjour%20AquaDynamic%2C%20je%20souhaite%20prendre%20rendez-vous." target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+              Écrire sur WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="hours-card reveal">
+          <h3>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><polyline points="12 7 12 12 15.5 14"></polyline></svg>
+            Horaires d'ouverture
+          </h3>
+          <dl class="hours-list">
+            <div><dt>Lundi – Vendredi</dt><dd>08h00 – 18h30</dd></div>
+            <div><dt>Samedi</dt><dd>08h30 – 13h00</dd></div>
+            <div><dt>Dimanche</dt><dd>Fermé</dd></div>
+          </dl>
+          <p class="hours-note">
+            Séances individuelles sur rendez-vous. Contactez-nous par téléphone ou WhatsApp pour convenir d'un créneau.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== I. FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#accueil" aria-label="Clinique AquaDynamic - Retour en haut">
+          <span class="brand-mark">
+            <img
+              class="brand-logo"
+              src="assets/images/logo2.png"
+              alt="Logo AquaDynamic"
+              width="40"
+              height="40"
+              loading="lazy"
+              decoding="async"
+            >
+          </span>
+          <span class="brand-text">
+            <strong>AquaDynamic</strong>
+          </span>
+        </a>
+        <p class="footer-tagline">
+          Santé, rééducation, kinésithérapie, balnéothérapie et aquagym depuis 2022.<br>
+          Responsable : <strong>HOEHANOU Komlan Augustin</strong>.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#a-propos">À propos</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Coordonnées</h3>
+        <ul class="footer-links">
+          <li><a href="tel:+22890225521">+228 90 22 55 21</a></li>
+          <li><a href="tel:+22896520764">+228 96 52 07 64</a></li>
+          <li><a href="https://wa.me/22890225521" target="_blank" rel="noopener noreferrer">WhatsApp : +228 90 22 55 21</a></li>
+          <li><a href="mailto:komlanhoehan@gmail.com">komlanhoehan@gmail.com</a></li>
+          <li>Agbalépédo, derrière l'Orabank de GTA, Lomé</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Réseaux sociaux</h3>
+        <p class="footer-social-note">Remplacez ces adresses par les pages officielles de votre clinique :</p>
+        <div class="social-links">
+          <!-- Remplacer par l'URL de la page Facebook de la clinique -->
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Suivre AquaDynamic sur Facebook (nouvel onglet)">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <!-- Remplacer par l'URL du compte Instagram de la clinique -->
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Suivre AquaDynamic sur Instagram (nouvel onglet)">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <!-- Remplacer par l'URL de la page LinkedIn de la clinique -->
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="Suivre AquaDynamic sur LinkedIn (nouvel onglet)">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2022 – 2026</span> AquaDynamic. Tous droits réservés.</p>
+      <p class="footer-meta">Kinésithérapie, balnéothérapie &amp; aquagym · Agbalépédo, Lomé.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== BOUTON FLOTTANT WHATSAPP ===================== -->
+  <div class="floating-actions" aria-label="Contact rapide">
+    <a
+      class="floating-whatsapp"
+      href="https://wa.me/22890225521?text=Bonjour%20AquaDynamic%2C%20je%20souhaite%20prendre%20rendez-vous."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Contacter AquaDynamic sur WhatsApp"
+      title="Écrire sur WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+      </svg>
+    </a>
+  </div>
+
+  <!-- Script principal différé pour ne pas ralentir le premier affichage -->
+  <script src="js/script.js" defer></script>
+</body>
+</html>
